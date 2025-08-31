@@ -15,7 +15,7 @@ A community-driven platform for preserving India's cultural landmarks through mu
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YourUsername/HeritageLens.git
+git clone https://github.com/Harshavardhan1636/HeritageLens.git
 cd HeritageLens
 ```
 
