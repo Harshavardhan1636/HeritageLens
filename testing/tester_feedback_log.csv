@@ -1,0 +1,4 @@
+tester_id,device,network,issue,suggestion,status
+T01,Redmi 9A,Jio 2G,Upload stuck on big image,Compress more; show progress,fixed
+T02,Realme C11,Airtel 3G,Gallery slow,Use thumbnails only,fixed
+T03,Samsung A22,Wi‑Fi,Unsure about license,Add consent text & warning,fixed

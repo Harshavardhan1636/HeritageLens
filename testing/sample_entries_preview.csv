@@ -1,0 +1,3 @@
+id,timestamp,language,state,district,place_name,tags,description,image_path,thumb_path,lat,lon,uploader
+ex1,2025-08-28T13:20:00Z,Telugu,Telangana,Hyderabad,Charminar,Temple;Market,ఇది చార్మినార్—హైదరాబాద్ నగరానికి చిహ్నం.,data/images/ex1.jpg,data/thumbs/ex1_thumb.jpg,17.3616,78.4747,Tester A
+ex2,2025-08-28T13:30:00Z,Hindi,Delhi,New Delhi,Qutub Minar,Fort,यह क़ुतुब मीनार है—दिल्ली का ऐतिहासिक स्मारक।,data/images/ex2.jpg,data/thumbs/ex2_thumb.jpg,28.5244,77.1855,Tester B

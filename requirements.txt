@@ -1,0 +1,7 @@
+streamlit
+pandas
+Pillow
+langdetect
+yake
+googletrans==4.0.0-rc1
+nest-asyncio

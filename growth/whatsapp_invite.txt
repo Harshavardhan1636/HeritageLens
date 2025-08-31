@@ -1,0 +1,6 @@
+*HeritageLens — Preserve Your Place in Your Language 🇮🇳*
+
+Upload 1 photo of a monument/market/temple/festival you love. Add a 2‑line description in *your language*. That’s it.
+
+🔗 App: https://huggingface.co/spaces/<your-org>/heritagelens
+⏱️ Takes 60 seconds • Data is open (CC BY 4.0)
