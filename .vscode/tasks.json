@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Streamlit",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "streamlit", "run", "app.py"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Lint with Ruff",
+            "type": "shell",
+            "command": "${command:python.interpreterPath}",
+            "args": ["-m", "ruff", "check", "."],
+            "problemMatcher": []
+        }
+    ]
+}

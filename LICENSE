@@ -1,21 +1,195 @@
-MIT License
+GNU AFFERO GENERAL PUBLIC LICENSE
+Version 3, 19 November 2007
 
-Copyright (c) 2025 HeritageLens
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+                       Preamble
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+The GNU Affero General Public License is a free software license that
+ensures that everyone has the freedom to run, study, share, and modify
+the software. It is specifically designed to guarantee that this
+freedom is preserved when the software is used on servers or in
+other networked environments. The AGPL requires that the source code
+of modified versions be made available to all users, thus promoting
+the sharing of improvements and ensuring that the software remains
+free for all its users.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+                       Terms of the License
+
+0. Definitions.
+
+"This License" refers to version 3 of the GNU Affero General Public
+License.
+
+"Copyright" also means copyright-like rights such as those
+contained in similar protective laws.
+
+"The Program" refers to any copyrightable work licensed under this
+License.
+
+"Modified Version" of The Program means any derivative work under
+copyright law: a work based on The Program or on another
+Modified Version of The Program.
+
+"You" means the licensee in the case of an individual or group of
+individuals, or the licensee in the case of an organization.
+
+1. Source Code.
+
+The source code for a work means the preferred form of the work for
+making modifications to it, including all modules it contains, plus
+any associated interface definition files, scripts used to control
+compilation and installation of the executable, and documentation
+in a format suitable for developing, using, and modifying
+the work.
+
+The source code for a work in the form of a compiled executable is
+not the source code for that work.
+
+2. Basic Permissions.
+
+You are permitted to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of The Program, and to permit
+persons to whom The Program is furnished to do so, all subject to
+the terms and conditions of this License.
+
+3. Copyleft.
+
+You may not impose any further restrictions on the exercise of the
+rights granted or affirmed under this License. You may not
+distribute The Program or Modified Versions of The Program in any
+manner that would cause these rights to vanish or to be
+ineffectual.
+
+4. Distribution of Modified Versions.
+
+You may distribute Modified Versions of The Program under the
+conditions of section 3 above, provided that you also meet all of
+the following conditions:
+
+    a. The Modified Version must be licensed as a whole under this
+    License, or under a later version of this License as published by
+    the Free Software Foundation. You may not impose any further
+    restrictions on the rights granted or affirmed under this License.
+
+    b. The Modified Version must contain a prominent notice
+    conspicuously displayed to recipients, stating that you have
+    changed the Program, and giving the title of the work and the
+    name of its original author or authors.
+
+    c. The Modified Version must be accompanied by a copy of this
+    License, or by a written offer, valid for at least three years
+    and valid for as long as you offer spare parts or customer
+    support for the Modified Version, to supply the Corresponding
+    Source under the terms of this License.
+
+5. Combination of The Program with Other Software.
+
+You may combine The Program with other software, or incorporate The
+Program into other software, or use The Program as a component of
+a larger program, or use The Program in the development of other
+software, or use The Program in any other way, provided that you
+meet all of the following conditions:
+
+    a. The combination of The Program with other software must be
+    licensed as a whole under this License, or under a later version
+    of this License as published by the Free Software Foundation.
+
+    b. The combination of The Program with other software must not
+    impose any further restrictions on the rights granted or affirmed
+    under this License.
+
+    c. The combination of The Program with other software must not
+    cause the license terms of The Program to be violated.
+
+6. Conveying Non-Source Forms.
+
+You may convey non-source forms of The Program, such as compiled
+executables, under the terms of sections 2 and 3 above, provided
+that you also meet all of the following conditions:
+
+    a. The conveyed form must be accompanied by a copy of the
+    Corresponding Source.
+
+    b. The conveyed form must be accompanied by a copy of this
+    License.
+
+    c. The conveyed form must not impose any further restrictions on
+    the rights granted or affirmed under this License.
+
+7. Additional Terms.
+
+"Additional permissions" are terms that supplement the conditions of
+this License by making exceptions from one or more of its conditions.
+Additional permissions that are applicable to the whole of The
+Program shall be treated as though they were included in this
+License, to the extent that they are valid under applicable law.
+If additional permissions apply only to part of The Program, you
+must identify the part to which they apply.
+
+8. Disclaimer of Warranty.
+
+There is no warranty for The Program, express or implied, including
+but not limited to the implied warranties of merchantability and
+fitness for a particular purpose. The entire risk as to the quality
+and performance of The Program is with you.
+
+9. Limitation of Liability.
+
+In no event will any author or copyright holder be liable to you for
+any damages, including any general, special, incidental, or
+consequential damages arising out of the use or inability to use
+The Program (including but not limited to loss of data or data
+being rendered inaccurate or losses sustained by you or third
+parties or a failure of The Program to operate with any other
+programs), even if such holder or other party has been advised of
+the possibility of such damages.
+
+10. Termination.
+
+This License and the rights granted hereunder will terminate
+automatically upon any breach by you of the terms of this License.
+Individuals or organizations who have received Modified Versions
+from you under this License, however, will not have their licenses
+terminated provided such individuals or organizations remain in
+full compliance with those licenses. Sections 1, 2, 3, 4, 5, 6, 7,
+8, 9, and 10 shall survive any termination of this License.
+
+11. Acceptance Not Required for Having Effect.
+
+You are not required to accept this License in order for it to have
+effect. The rights granted by this License become effective upon
+your exercising one of the rights granted hereunder.
+
+12. Miscellaneous.
+
+Each time you redistribute The Program (or any work based on The
+Program), the recipient automatically receives a license from the
+original licensors to run, study, share, and modify The Program
+subject to these terms and conditions. You may not impose any
+further restrictions on the exercise of the rights granted or
+affirmed under this License. The license granted hereunder is
+irrevocable, except as stated in section 10.
+
+This License is governed by the law of the jurisdiction specified
+in the document, with the exception of its conflict of law
+provisions. If the document does not specify a jurisdiction, or if
+the jurisdiction specified does not permit the application of
+this License, then the law of the jurisdiction in which the
+licensor resides shall apply.
+
+If you cannot distribute so as to satisfy simultaneously your
+obligations under this License and any other pertinent obligations,
+then as a consequence you may not distribute The Program at all.
+
+The Free Software Foundation may publish revised and/or new
+versions of the GNU Affero General Public License from time to
+time. Such new versions will be similar in spirit to the present
+version, but may differ in detail to address new problems or
+concerns. See <https://www.gnu.org/licenses/agpl.html>.
+
+Please address all inquiries regarding this License to the Free
+Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,
+MA 02110-1301, USA.

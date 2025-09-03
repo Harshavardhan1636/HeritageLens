@@ -2,41 +2,23 @@
 __pycache__/
 *.py[cod]
 *$py.class
-*.so
 .Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-*.egg-info/
-.installed.cfg
-*.egg
+*.so
+.env
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 
 # Project specific
 data/images/*
-data/thumbs/*
-data/*.csv
 !data/images/.gitkeep
-!data/thumbs/.gitkeep
-
-# Virtual Environment
-venv/
-.env
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
+*.log

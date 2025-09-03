@@ -41,6 +41,21 @@ HeritageLens/
 └── README.md         # This file
 ```
 
+## Keywords
+- 🏛️ Cultural Heritage
+- 🗺️ Landmarks Documentation
+- 🇮🇳 Indian Culture
+- 📱 Web Application
+- 🖼️ Image Processing
+- 🌐 Multilingual Support
+- 📊 Data Collection
+- 🏺 Heritage Preservation
+- 📚 Cultural Documentation
+- 🔍 Search & Discovery
+
+## Tags
+`#cultural-heritage` `#landmarks` `#india` `#streamlit` `#image-processing` `#multilingual` `#telugu` `#data-collection` `#preservation` `#cultural-documentation`
+
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
